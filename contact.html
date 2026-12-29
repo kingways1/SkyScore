@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Sky Score Investment</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+    <div class="container nav-wrap">
+        <a class="brand" href="index.html">
+            <span class="brand-mark">SS</span>
+            <span>SKY SCORE<small>INVESTMENT</small></span>
+        </a>
+
+        <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+
+        <nav class="main-nav">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="plans.html">Investment Plans</a>
+            <a href="why-us.html">Why Us</a>
+            <a href="faqs.html">FAQs</a>
+            <a class="active" href="contact.html">Contact</a>
+            <a class="nav-cta" href="plans.html">Explore Plans ↗</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+
+    <section class="page-hero">
+        <div class="container">
+            <p class="eyebrow">GET IN TOUCH</p>
+            <h1>Let's start a <em>conversation.</em></h1>
+            <p>
+                Send a question about the website concept or
+                the information displayed here.
+            </p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container contact-grid">
+
+            <form class="contact-form">
+
+                <label for="name">Full name</label>
+                <input
+                    id="name"
+                    name="name"
+                    required
+                    placeholder="Your name">
+
+                <label for="email">Email address</label>
+                <input
+                    id="email"
+                    name="email"
+                    type="email"
+                    required
+                    placeholder="you@example.com">
+
+                <label for="topic">Subject</label>
+                <select id="topic" name="topic">
+                    <option>General enquiry</option>
+                    <option>Investment plan information</option>
+                    <option>Website support</option>
+                </select>
+
+                <label for="message">Message</label>
+                <textarea
+                    id="message"
+                    name="message"
+                    rows="5"
+                    required
+                    placeholder="How can we help?"></textarea>
+
+                <button class="btn btn-primary" type="submit">
+                    Send enquiry ↗
+                </button>
+
+                <p class="form-note" aria-live="polite">
+                    Demo form only. Connect a secure backend before
+                    collecting or sending enquiries.
+                </p>
+
+            </form>
+
+            <aside class="contact-card">
+
+                <p class="eyebrow">OUR LOCATION</p>
+                <h2>Visit or find us</h2>
+
+                <p>
+                    402 E Main St.<br>
+                    Campbellsville, KY 42718 USA
+                </p>
+
+                <a class="text-link"
+                   target="_blank"
+                   rel="noopener"
+                   href="https://www.google.com/maps/search/?api=1&query=402%20E%20Main%20St%2C%20Campbellsville%2C%20KY%2042718%20USA">
+                    Get directions in Google Maps ↗
+                </a>
+
+                <div class="map-frame contact-map">
+                    <iframe
+                        title="Map to Sky Score address"
+                        loading="lazy"
+                        src="https://www.google.com/maps?q=402%20E%20Main%20St%2C%20Campbellsville%2C%20KY%2042718%20USA&output=embed">
+                    </iframe>
+                </div>
+
+            </aside>
+
+        </div>
+    </section>
+
+</main>
+
+<footer class="site-footer">
+    <div class="container footer-grid">
+
+        <div class="footer-brand">
+            <a class="brand" href="index.html">
+                <span class="brand-mark">SS</span>
+                <span>SKY SCORE<small>INVESTMENT</small></span>
+            </a>
+            <p>Information-first investment website concept.</p>
+        </div>
+
+        <div>
+            <h4>Explore</h4>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="plans.html">Investment Plans</a>
+            <a href="why-us.html">Why Us</a>
+        </div>
+
+        <div>
+            <h4>Address</h4>
+            <p>402 E Main St.<br>Campbellsville, KY 42718 USA</p>
+            <a class="footer-map" target="_blank" rel="noopener"
+               href="https://www.google.com/maps/search/?api=1&query=402%20E%20Main%20St%2C%20Campbellsville%2C%20KY%2042718%20USA">
+                Open in Google Maps ↗
+            </a>
+        </div>
+
+        <div>
+            <h4>Find Us</h4>
+            <div class="map-frame">
+                <iframe title="Map location" loading="lazy"
+                    src="https://www.google.com/maps?q=402%20E%20Main%20St%2C%20Campbellsville%2C%20KY%2042718%20USA&output=embed">
+                </iframe>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="container footer-bottom">
+        <span>© <span id="year"></span> Sky Score Investment. Website concept.</span>
+        <span>Investments involve risk.</span>
+    </div>
+</footer>
+
+<div class="chat-widget">
+    <button class="chat-launcher" aria-label="Open investment progress chat">
+        <span>✦</span><b>Progress chat</b>
+    </button>
+
+    <section class="chat-panel" hidden>
+        <div class="chat-head">
+            <div>
+                <b>Sky Score Assistant</b>
+                <small>Investment progress demo</small>
+            </div>
+            <button class="chat-close">×</button>
+        </div>
+
+        <div class="chat-messages">
+            <div class="message bot">
+                This is a sample progress assistant, not connected to a live account.
+            </div>
+        </div>
+
+        <div class="chat-choices">
+            <button data-chat="summary">Portfolio summary</button>
+            <button data-chat="progress">Progress update</button>
+            <button data-chat="risk">Risk information</button>
+        </div>
+
+        <div class="chat-input-row">
+            <input class="chat-input" placeholder="Ask about the demo...">
+            <button class="chat-send">➤</button>
+        </div>
+    </section>
+</div>
+
+</body>
+</html>
